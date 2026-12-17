@@ -1,10 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
-  <path fill="#2b213e" d="M4 2h16v20H4v-1H3v-1H2V4h1V3h1z"/>
-  <path fill="#e46b55" d="M4 3h15v13H4v1H3V4h1zM4 20h15v1H4z"/>
-  <path fill="#ffad63" d="M4 3h15v1H4zM5 4h1v12H5zM8 4h10v11H8z"/>
-  <path fill="#ac4950" d="M6 4h1v12H6zM9 6h8v5H9z"/>
-  <path fill="#fff3cc" d="M10 7h6v3h-6zM4 17h14v3H4v-1H3v-1h1z"/>
-  <path fill="#d39b7b" d="M6 18h12v1H6z"/>
-  <path fill="#224553" d="M12 17h5v6h-2v-1h-1v1h-2z"/>
-  <path fill="#55dec3" d="M13 17h3v5h-1v-1h-1v1h-1z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="208" role="img" aria-labelledby="title desc">
+  <title id="title">Code Reader · TypeScript</title>
+  <desc id="desc">Save notes, web pages and PDFs. Cite them as you write.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif }
+    .name { font-size: 17px; font-weight: 650; fill: #f6f8ff }
+    .body { font-size: 14px; fill: #c8cfe3 }
+    .lang { font: 12px Menlo, Consolas, monospace; fill: #edf3ff }
+    .small, .narrow { display: none }
+    .small .lang, .narrow .lang { fill: #77aeff }
+    @media (max-width: 283.5px) {
+      .wide { display: none }
+      .small { display: inline }
+      .body { font-size: 13px }
+      .name { font-size: 16px }
+    }
+    @media (max-width: 202.5px) {
+      .small, .arrow { display: none }
+      .narrow { display: inline }
+      .name { font-size: 15px }
+      .lang { font-size: 11px }
+    }
+    @media (max-width: 114.75px) {
+      .name { font-size: 13px }
+      .lang { font-size: 10px }
+    }
+  </style>
+  <!-- Includes both gaps between the three cards (2% + 32% + 2% of the row). -->
+  <svg x="5.5556%" width="88.8888%" height="208">
+    <defs>
+      <clipPath id="card"><rect width="100%" height="208" rx="9"/></clipPath>
+      <linearGradient id="sky" x2="0" y2="1">
+        <stop stop-color="#573776"/>
+        <stop offset=".65" stop-color="#e47772"/>
+        <stop offset="1" stop-color="#ffcf86"/>
+      </linearGradient>
+      <radialGradient id="glow">
+        <stop stop-color="#ffde7b" stop-opacity=".65"/>
+        <stop offset="1" stop-color="#ffde7b" stop-opacity="0"/>
+      </radialGradient>
+      <path id="spark" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    </defs>
+    <g clip-path="url(#card)">
+      <rect width="100%" height="100%" fill="#131a33"/>
+      <svg width="100%" height="100" viewBox="0 0 140 50" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+        <path fill="url(#sky)" d="M0 0h140v50H0z"/>
+        <ellipse cx="70" cy="24" rx="38" ry="30" fill="url(#glow)"/>
+        <!-- Clouds at sunset -->
+        <path fill="#f99077" d="M0 16h6v-3h4v-2h8v2h4v3h5v1h7v2H0zM85 15h11v-2h4v-2h8v1h3v2h6v2H85z"/>
+        <path fill="#ffd091" d="M0 19h28v1H0zM17 18h7v1h-7zM90 16h21v1H90zM101 25h23v1h-23zM18 29h20v1H18z"/>
+        <path fill="#ffae70" d="M14 35h8v-3h6v-2h4v-4h7v2h5v3h4v1h6v3h6v2H14zM96 32h10v-2h6v-3h8v-5h4v-3h8v2h5v3h3v10H96z"/>
+        <path fill="#b35b6d" d="M0 26h6v3h4v3h6v2h8v3h10v-2h6v-2h4v3h7v2h14v3h16v-2h9v-3h7v-2h4v-2h4v2h6v3h9v-2h8v-4h12v19H0z"/>
+        <path fill="#633963" d="M0 33h8v2h6v4h8v3h12v-2h4v-2h6v3h9v2h11v2h19v-3h8v-2h8v-3h5v-2h6v-2h5v-2h7v-2h10v-4h8v25H0z"/>
+        <path fill="#322448" d="M0 38h8v2h9v2h5v2h14v-1h5v2h9v2h11v2h23v-2h7v-2h13v-3h10v-2h7v-3h7v-3h12v16H0z"/>
+        <path fill="#452552" d="M22 9h2v1h2v1h2v-1h2V9h2v2h-3v1h-1v1h-2v-1h-1v-1h-3zM35 15h3v1h1v-1h3v1h-2v1h-3v-1h-2zM112 21h3v1h1v-1h3v1h-2v1h-3v-1h-2z"/>
+        <g fill="#fff4bf">
+          <use href="#spark" x="45" y="22"/><use href="#spark" x="90" y="9"/><use href="#spark" x="96" y="27"/>
+          <path d="M51 8h1v1h-1zM63 11h1v1h-1zM73 6h1v1h-1zM80 10h1v1h-1zM40 6h1v1h-1zM87 23h1v1h-1z"/>
+        </g>
+        <!-- Open book -->
+        <g transform="translate(49 13)">
+          <path fill="#361d3c" d="M0 5h3V2h4V0h8v1h4v1h4V1h4V0h8v2h4v3h3v20H26v1h-2v2h-6v-2h-2v-1H0z"/>
+          <path fill="#d34749" d="M1 6h40v17H26v1h-4v2h-2v-2h-4v-1H1z"/>
+          <path fill="#c17658" d="M4 3h13v2h8V3h13v18H26v2H16v-2H4z"/>
+          <path fill="#ffe5ab" d="M4 4h4V2h7v1h3v1h2v17h-3v-1h-3v-1H7v1H4z"/>
+          <path fill="#fffae0" d="M22 4h3V3h3V2h6v2h4v15H27v1h-3v1h-2z"/>
+          <path fill="#c7815a" d="M7 6h8v1h2v1H7zM7 10h10v1H7zM7 13h8v1H7zM7 16h5v1H7zM25 7h2V6h8v2H25zM25 10h10v1H25zM25 13h8v1h-8z"/>
+          <path fill="#b13e46" d="M29 14h5v14h-1v-1h-1v-1h-1v1h-1v1h-1z"/>
+          <path fill="#fa6354" d="M29 14h4v11h-4z"/>
+        </g>
+      </svg>
+      <g class="wide">
+        <text class="name" x="16" y="131">Code Reader</text>
+        <g transform="translate(-16 130)">
+          <circle cx="100%" transform="translate(-82 -4)" r="4" fill="#77aeff"/>
+          <text class="lang" x="100%" text-anchor="end">TypeScript</text>
+        </g>
+        <text class="body" x="16" y="161">Save notes, pages and PDFs.<tspan x="16" dy="20">Cite them as you write.</tspan></text>
+      </g>
+      <g class="small" text-anchor="middle">
+        <text class="name" x="50%" y="125">Code Reader</text>
+        <text class="body" x="50%" y="149">Save and cite notes,<tspan x="50%" dy="17">web pages and PDFs.</tspan></text>
+        <text class="lang" x="50%" y="192">TypeScript</text>
+      </g>
+      <g class="narrow" text-anchor="middle">
+        <text class="name" x="50%" y="130">Code<tspan x="50%" dy="20">Reader</tspan></text>
+        <text class="lang" x="50%" y="181">TypeScript</text>
+      </g>
+      <svg class="arrow" x="100%" overflow="visible" width="1" height="1">
+        <g transform="translate(-32 8)">
+          <rect width="24" height="24" rx="6" fill="#10142e" fill-opacity=".58"/>
+          <path stroke="#fff" fill="none" stroke-width="1.7" d="M7 17 17 7M8 7h9v9"/>
+        </g>
+      </svg>
+    </g>
+  </svg>
 </svg>
